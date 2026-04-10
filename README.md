@@ -4,9 +4,11 @@
 
 **A minimalist star-catching game, built entirely by AI in five minutes.**
 
-[**▶ Play Now**](https://torantulino.github.io/stellar-drift/)
+<a href="https://torantulino.github.io/stellar-drift/">
+  <img src="https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-torantulino.github.io-000000?style=for-the-badge&logoColor=white&labelColor=6366f1&color=111827" alt="Play Now" height="50">
+</a>
 
-<br>
+<br><br>
 
 <img src="https://img.shields.io/badge/built%20with-AutoGPT%20AutoPilot-6366f1?style=for-the-badge" alt="Built with AutoGPT AutoPilot">
 <img src="https://img.shields.io/badge/time-5%20minutes-22c55e?style=for-the-badge" alt="Built in 5 minutes">
